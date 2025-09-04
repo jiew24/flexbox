@@ -1,0 +1,37 @@
+p{
+    color: papayawhip;
+}
+
+h1{
+    color: rgb(102, 78, 156);
+    text-align: center;
+}
+
+img{
+    height: 100px;
+    width: 50px;
+    border-radius: 20px;
+}
+
+
+h2, h3, h4, .xyz, #abc {
+    color: rgb(94, 64, 64);
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+
+.redy{
+    color: rgba(255, 0, 0, 0.03);
+}
+
+.hsl{
+    background-color: hsl(174, 41%, 48%);
+    padding: 40px;
+}
+.hsla{
+    background-color: hsla(341, 76%, 48%, 0.9);
+    padding: 50px ;
+}
